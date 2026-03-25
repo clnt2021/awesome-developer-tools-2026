@@ -140,6 +140,8 @@ Contributions welcome! Please read the [contributing guidelines](CONTRIBUTING.md
 
 ## Related Lists
 
+- [API Testing Toolkit](https://github.com/Spinov001/api-testing-toolkit) — Lightweight CLI for testing REST APIs
+
 - [Awesome Free Research APIs](https://github.com/Spinov001/awesome-free-research-apis) — 200+ free APIs for data research
 - [Web Scraping Cheatsheet](https://github.com/Spinov001/web-scraping-cheatsheet) — Ultimate scraping reference
 - [Awesome LLM Tools](https://github.com/Spinov001/awesome-llm-tools) — LLM development resources
