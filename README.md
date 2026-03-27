@@ -157,3 +157,11 @@ Contributions welcome! Please read the [contributing guidelines](CONTRIBUTING.md
 - [Portfolio](https://spinov001-art.github.io)
 
 ⭐ Star this repo to stay updated with the best developer tools!
+
+---
+
+## Author
+
+Built by Alex Spinov — production-grade web scrapers and data tools.
+
+- [88+ scrapers on Apify](https://apify.com/knotless_cadence) | Email: **spinov001@gmail.com**
