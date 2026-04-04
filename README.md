@@ -153,8 +153,7 @@ Contributions welcome! Please read the [contributing guidelines](CONTRIBUTING.md
 **Alex Spinov** — Building developer tools & open-source resources
 
 - [GitHub](https://github.com/Spinov001) — 190+ repos
-- [Email](mailto:spinov001@gmail.com) — 400+ articles on APIs, AI & web scraping
-- [Portfolio](https://spinov001-art.github.io)
+- [Portfolio](https://spinov001-art.github.io) — 400+ articles on APIs, AI & web scraping
 
 ⭐ Star this repo to stay updated with the best developer tools!
 
